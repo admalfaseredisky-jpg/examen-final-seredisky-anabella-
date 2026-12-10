@@ -1,15 +1,13 @@
 # Síntesis (NotebookLM)
 
-**Pregunta del caso:** ¿Qué estudiantes necesitan atención, qué acciones corresponden y cómo se lo comunicamos a las familias respetando la privacidad?
+**Pregunta del caso:** ¿Qué acciones de acompañamiento puede impulsar la preceptoría para sostener las trayectorias escolares de los estudiantes de 1ª año y prevenir el abandono?
 
-## Síntesis
-(Pegá acá el resultado de NotebookLM, ordenado y en tus palabras.)
 
-## Hallazgos clave
-Marcá cada uno con **[VERIFICADO]** si lo contrastaste con la fuente original o **[REVISAR]** si no pudiste verificarlo.
 
-1.
-2.
-3.
+Que Tenes que hacer:
 
-## Ideas que voy a usar en el plan de acción
+1.Pedile a Notebook que arme una síntesis orientada a esa pregunta, a partir de las fuentes de tu cuaderno.
+2.Pedile que te entregue la síntesis como archivo docx
+3.Subi el archivo a la carpeta 01-investigacion unicamente( a esa misma carpeta) 
+
+
